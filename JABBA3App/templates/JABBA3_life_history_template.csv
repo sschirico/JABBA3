@@ -1,0 +1,13 @@
+parameter,value,unit,description,status
+linf,,cm,Asymptotic length (von Bertalanffy),required
+k,,per year,Von Bertalanffy growth rate,required
+t0,,years,Age at length zero (default -0.5),optional
+M,,per year,Natural mortality,required
+L50,,cm,Length at 50% maturity,required
+L95,,cm,Length at 95% maturity (default L50 + 0.2 Linf),optional
+a,,kg / cm^b,Weight-length parameter a (W = a L^b),required
+b,,none,Weight-length parameter b,required
+h,,none,Steepness of the Beverton-Holt stock-recruitment relationship (default 0.7),optional
+amax,,years,Maximum age (default: age at which 1% of a cohort survives),optional
+SL50,,cm,Length at 50% selectivity of the main fishery,"optional, recommended"
+SL95,,cm,Length at 95% selectivity of the main fishery,"optional, recommended"
